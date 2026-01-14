@@ -1,6 +1,6 @@
-const GEMINI_API_KEY = "AIzaSyBpwgj7PqbHb6dRvnxEztcjUZnFTGgwWhc"; 
-const GEMINI_MODEL = "gemini-1.5-flash"; 
-const YOUTUBE_API_KEY = "AIzaSyCIRiWkWZHFVR9uE30hny1D34YKkPRFU0I";
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
+const YOUTUBE_API_KEY = import.meta.env.VITE_YOUTUBE_API_KEY;
+const GEMINI_MODEL = "gemini-1.5-flash";
 
 let currentQuizData = [];
 let userAnswers = [];
