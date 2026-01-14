@@ -42,15 +42,6 @@ PDF.js – PDF text extraction
 
 
 
-📂 Project Structure
-
-📁 Smart-Deck
-│
-├── index.html      # Main UI
-├── script.js       # Application logic & API calls
-├── style.css       # Styling (if present)
-└── README.md       # Project documentation
-
 
 ⚙️ How It Works
 
